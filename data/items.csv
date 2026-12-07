@@ -1,0 +1,11 @@
+id,data,description
+1,"Spring Boot and Apache Lucene","Full-text search with n-grams for fuzzy matching"
+2,"Lucene n-gram analyzer","Indexes character n-grams and builds a BooleanQuery at search time"
+3,"Spring Batch import","Reads a large CSV file in chunks and writes documents to the Lucene index"
+4,"UnifiedHighlighter","Highlights matched words in stored fields with mark tags"
+5,"BM25 scoring","Sorts hits by Lucene score and cuts off low-scoring results"
+6,"Elasticsearch alternative","An embedded search index without a separate search server"
+7,"In-memory search index","ByteBuffersDirectory keeps every segment on the Java heap"
+8,"Fuzzy matching","Character n-grams tolerate typos and partial words"
+9,"Поиск по документам","Нечёткий поиск с подсветкой совпадений и ограничением по score"
+10,"Spring Batch chunk processing","Resourceless transaction manager is enough when the sink is Lucene"

@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: lucene-ngram-demo
+  batch:
+    job:
+      enabled: false        # job запускается вручную: из IndexWarmupRunner или POST /api/admin/reindex
+
+server:
+  port: 8080
+
+app:
+  lucene:
+    # RAM buffer IndexWriter (сегменты всё равно живут в heap, поэтому немного)
+    ram-buffer-mb: 64
+    ngram:
+      min: 2
+      max: 4
+  import:
+    csv: ./data/items.csv
+    on-startup: true        # in-memory индекс пуст после рестарта -> строим при старте
+  search:
+    min-should-match: 0.4   # доля n-грамм запроса, которая должна совпасть
+    max-limit: 100
+
+logging:
+  level:
+    org.apache.lucene: WARN
